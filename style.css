@@ -1,0 +1,424 @@
+{\rtf1\ansi\ansicpg950\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root\{\
+    --bg:#FBFBFA;\
+    --card:#FFFFFF;\
+\
+    --text:#2A2A2A;\
+    --sub:#7A7A7A;\
+\
+    --green:#4A5D4E;\
+    --orange:#BD6B42;\
+\
+    --border:#ECEBE8;\
+\
+    --shadow:\
+    0 2px 10px rgba(0,0,0,.04);\
+\
+    --radius:18px;\
+\}\
+\
+*\{\
+    margin:0;\
+    padding:0;\
+    box-sizing:border-box;\
+    font-family:\
+    'Noto Sans TC',\
+    sans-serif;\
+\}\
+\
+body\{\
+    background:var(--bg);\
+    color:var(--text);\
+\}\
+\
+.app\{\
+    max-width:480px;\
+    margin:auto;\
+    min-height:100vh;\
+\
+    padding-bottom:100px;\
+\}\
+\
+/* Header */\
+\
+.app-header\{\
+    padding:24px 20px 18px;\
+\}\
+\
+.app-header h1\{\
+    font-size:24px;\
+    font-weight:700;\
+\}\
+\
+#countdown\{\
+    margin-top:6px;\
+    color:var(--sub);\
+    font-size:13px;\
+\}\
+\
+#weather-box\{\
+    margin-top:12px;\
+\
+    background:\
+    rgba(74,93,78,.08);\
+\
+    padding:12px;\
+\
+    border-radius:12px;\
+\
+    font-size:14px;\
+\}\
+\
+/* Pages */\
+\
+.page\{\
+    display:none;\
+    padding:0 16px 20px;\
+\}\
+\
+.page.active\{\
+    display:block;\
+\}\
+\
+/* Cards */\
+\
+.card\{\
+    background:var(--card);\
+\
+    border-radius:\
+    var(--radius);\
+\
+    padding:18px;\
+\
+    margin-bottom:14px;\
+\
+    border:\
+    1px solid var(--border);\
+\
+    box-shadow:\
+    var(--shadow);\
+\}\
+\
+.card h2\{\
+    font-size:17px;\
+    margin-bottom:12px;\
+\}\
+\
+/* Buttons */\
+\
+.primary-btn\{\
+    width:100%;\
+\
+    background:\
+    var(--text);\
+\
+    color:white;\
+\
+    border:none;\
+\
+    padding:14px;\
+\
+    border-radius:12px;\
+\
+    font-size:15px;\
+\
+    cursor:pointer;\
+\}\
+\
+.primary-btn:active\{\
+    transform:scale(.98);\
+\}\
+\
+/* Day Tabs */\
+\
+#day-tabs\{\
+    display:flex;\
+\
+    overflow-x:auto;\
+\
+    gap:8px;\
+\
+    margin-bottom:16px;\
+\
+    scrollbar-width:none;\
+\}\
+\
+#day-tabs::-webkit-scrollbar\{\
+    display:none;\
+\}\
+\
+.day-btn\{\
+    border:none;\
+\
+    background:white;\
+\
+    border:\
+    1px solid var(--border);\
+\
+    border-radius:999px;\
+\
+    padding:10px 16px;\
+\
+    white-space:nowrap;\
+\
+    cursor:pointer;\
+\}\
+\
+.day-btn.active\{\
+    background:\
+    var(--text);\
+\
+    color:white;\
+\}\
+\
+/* Itinerary */\
+\
+.trip-card\{\
+    background:white;\
+\
+    border-radius:16px;\
+\
+    padding:16px;\
+\
+    margin-bottom:14px;\
+\
+    border:\
+    1px solid var(--border);\
+\}\
+\
+.trip-time\{\
+    font-size:12px;\
+\
+    color:var(--orange);\
+\
+    font-weight:700;\
+\
+    margin-bottom:8px;\
+\}\
+\
+.trip-title\{\
+    font-size:17px;\
+\
+    font-weight:700;\
+\
+    margin-bottom:8px;\
+\}\
+\
+.trip-desc\{\
+    font-size:14px;\
+\
+    line-height:1.7;\
+\
+    color:var(--sub);\
+\}\
+\
+.map-btn\{\
+    margin-top:12px;\
+\
+    width:100%;\
+\
+    border:none;\
+\
+    background:#F7F7F7;\
+\
+    padding:12px;\
+\
+    border-radius:10px;\
+\
+    cursor:pointer;\
+\}\
+\
+/* Map Page */\
+\
+.map-list\{\
+    display:flex;\
+\
+    flex-direction:column;\
+\
+    gap:10px;\
+\}\
+\
+.map-list button\{\
+    border:none;\
+\
+    background:#F6F6F6;\
+\
+    padding:14px;\
+\
+    border-radius:12px;\
+\
+    text-align:left;\
+\
+    cursor:pointer;\
+\}\
+\
+/* Ledger */\
+\
+.ledger-summary\{\
+    display:grid;\
+\
+    grid-template-columns:\
+    1fr 1fr;\
+\
+    gap:12px;\
+\
+    margin-bottom:18px;\
+\}\
+\
+.ledger-summary > div\{\
+    background:#F7F7F7;\
+\
+    padding:12px;\
+\
+    border-radius:12px;\
+\
+    text-align:center;\
+\}\
+\
+#total-jpy,\
+#total-twd\{\
+    margin-top:6px;\
+\
+    font-size:20px;\
+\
+    font-weight:700;\
+\}\
+\
+#expense-name,\
+#expense-amount\{\
+    width:100%;\
+\
+    padding:14px;\
+\
+    margin-bottom:10px;\
+\
+    border:\
+    1px solid var(--border);\
+\
+    border-radius:12px;\
+\
+    background:white;\
+\
+    outline:none;\
+\}\
+\
+.expense-item\{\
+    display:flex;\
+\
+    justify-content:\
+    space-between;\
+\
+    align-items:center;\
+\
+    padding:14px 0;\
+\
+    border-bottom:\
+    1px solid #f2f2f2;\
+\}\
+\
+.expense-title\{\
+    font-weight:600;\
+\}\
+\
+.expense-amount\{\
+    color:var(--orange);\
+\}\
+\
+/* Bottom Nav */\
+\
+.bottom-nav\{\
+    position:fixed;\
+\
+    left:50%;\
+\
+    transform:\
+    translateX(-50%);\
+\
+    bottom:0;\
+\
+    width:100%;\
+\
+    max-width:480px;\
+\
+    background:white;\
+\
+    border-top:\
+    1px solid var(--border);\
+\
+    display:flex;\
+\
+    justify-content:\
+    space-around;\
+\
+    padding:10px 0;\
+\
+    padding-bottom:\
+    calc(\
+      10px +\
+      env(\
+      safe-area-inset-bottom\
+      )\
+    );\
+\
+    z-index:999;\
+\}\
+\
+.nav-btn\{\
+    background:none;\
+\
+    border:none;\
+\
+    display:flex;\
+\
+    flex-direction:column;\
+\
+    align-items:center;\
+\
+    gap:4px;\
+\
+    color:var(--sub);\
+\
+    cursor:pointer;\
+\
+    font-size:11px;\
+\}\
+\
+.nav-btn.active\{\
+    color:var(--text);\
+\
+    font-weight:700;\
+\}\
+\
+/* Today */\
+\
+#today-content\{\
+    line-height:1.8;\
+\}\
+\
+#next-stop\{\
+    font-size:18px;\
+\
+    font-weight:700;\
+\
+    color:var(--green);\
+\}\
+\
+/* Desktop */\
+\
+@media(min-width:768px)\{\
+\
+    .app\{\
+        padding-top:20px;\
+    \}\
+\
+    .bottom-nav\{\
+        border-radius:\
+        20px 20px 0 0;\
+    \}\
+\}}
